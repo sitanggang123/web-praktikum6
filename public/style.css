@@ -1,0 +1,188 @@
+/* 🌼 Gaya Umum Halaman */
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #ffe5ec, #ffd6e0, #fff0f5);
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+/* 🌸 Header */
+header {
+  background: linear-gradient(90deg, #ff6b9d, #ff88b7);
+  color: white;
+  padding: 25px 0 15px 0;
+  text-align: center;
+  box-shadow: 0 3px 10px rgba(255, 105, 135, 0.3);
+}
+
+header h1 {
+  margin: 0 0 10px 0;
+  font-size: 1.8em;
+  letter-spacing: 1px;
+}
+
+/* Navigasi */
+nav {
+  margin-bottom: 10px;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 12px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+nav a:hover {
+  color: #ffe5ec;
+  text-shadow: 0 0 5px rgba(255, 255, 255, 0.8);
+}
+
+/* 🌷 Konten Utama */
+main {
+  max-width: 1000px;
+  background: #fff;
+  margin: 40px auto;
+  padding: 40px 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(255, 92, 141, 0.2);
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  padding: 25px;
+  max-width: 1100px;
+  margin: 0 auto;
+  justify-items: center; /* isi tiap sel di tengah */
+  justify-content: center; /* baris terakhir di tengah */
+}
+
+/* 🌺 Foto Galeri */
+.gallery img {
+  width: 100%;
+  max-width: 320px; /* biar ukuran konsisten */
+  height: 280px;
+  object-fit: contain;
+  background-color: #fff0f5;
+  border-radius: 16px;
+  box-shadow: 0 6px 15px rgba(255, 92, 141, 0.2);
+  transition: transform 0.4s ease, box-shadow 0.4s ease, filter 0.4s ease;
+  padding: 5px;
+}
+
+.gallery img:hover {
+  transform: scale(1.08);
+  filter: brightness(1.08) contrast(1.1);
+  box-shadow: 0 12px 25px rgba(255, 92, 141, 0.4);
+}
+
+.gallery-title {
+  text-align: center;
+  color: #ee396f;
+  font-size: 1.8em;
+  margin-bottom: 25px;
+  font-family: Arial, sans-serif;
+}
+
+/* 🌷 Hobi Container */
+.hobby-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center; /* sisa 2/1 di tengah */
+  gap: 25px;
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+/* 🌼 Kartu Hobi */
+.hobby-card {
+  background: white;
+  border-radius: 16px;
+  padding: 15px;
+  width: 300px; /* biar pas 3 kolom */
+  text-align: center;
+  box-shadow: 0 6px 15px rgba(255, 92, 141, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hobby-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 20px rgba(255, 92, 141, 0.3);
+}
+
+/* 🌸 Gambar di kartu hobi */
+.hobby-card img {
+  width: 100%;
+  height: 230px;
+  object-fit: contain;
+  background: #fff8fa;
+  border-radius: 12px;
+  margin-bottom: 10px;
+  padding: 5px;
+}
+
+.hobby-card h3 {
+  color: #ee396f;
+  font-size: 1.2em;
+  margin: 10px 0 6px;
+}
+
+.hobby-card p {
+  font-size: 0.95em;
+  color: #555;
+}
+
+.hobby-title {
+  text-align: center; /* teks di tengah */
+  color: #ee396f; /* warna pink sesuai tema */
+  font-size: 1.8em; /* ukuran judul */
+  margin-bottom: 25px; /* jarak ke container */
+  font-family: Arial, sans-serif; /* optional */
+}
+
+/* 🌸 Footer */
+footer {
+  text-align: center;
+  padding: 15px 0;
+  background: linear-gradient(90deg, #ff6b9d, #ff88b7);
+  color: #fff;
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  font-size: 0.95em;
+  box-shadow: 0 -2px 10px rgba(255, 92, 141, 0.3);
+}
+
+@media (max-width: 900px) {
+  .gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery img {
+    height: 200px;
+  }
+}
